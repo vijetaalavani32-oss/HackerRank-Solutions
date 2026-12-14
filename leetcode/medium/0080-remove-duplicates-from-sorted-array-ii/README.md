@@ -66,9 +66,9 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 ## Solution
 
 **Language:** Python  
-**Runtime:** 22 ms  
-**Memory:** 12.2 MB  
-**Submitted:** 2026-12-14T14:17:01.907Z  
+**Runtime:** 70 ms (beats 76.51%)  
+**Memory:** 15.1 MB (beats 33.83%)  
+**Submitted:** 2026-12-14T14:17:07.911Z  
 
 ```py
 class Solution(object):
