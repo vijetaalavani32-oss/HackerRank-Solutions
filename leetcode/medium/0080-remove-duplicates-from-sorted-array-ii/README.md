@@ -66,9 +66,9 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 ## Solution
 
 **Language:** Python  
-**Runtime:** 19 ms  
-**Memory:** 12 MB  
-**Submitted:** 2026-12-14T14:14:32.241Z  
+**Runtime:** 22 ms  
+**Memory:** 12.2 MB  
+**Submitted:** 2026-12-14T14:16:19.697Z  
 
 ```py
 class Solution(object):
@@ -79,7 +79,7 @@ class Solution(object):
         for i in range(1,len(nums)):
             if nums[i]!=nums[k-2]:
                 nums[k]=nums[i]
-                
+
                 k +=1
         return k
 ```
